@@ -1,0 +1,201 @@
+echo "# learning-react" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M master
+git remote add origin https://github.com/minimoha/learning-react.git
+git push -u origin master
+
+
+
+node -v
+
+npm install -g create-vite
+
+npm create vite@latest my-react-app -- --template react
+
+
+cd my-react-app
+
+npm install
+
+npm run dev
+
+localhost:5173
+
+npm i react@latest react-dom@latest
+
+
+public.tbl_etranzactoutwardtransactions
+
+ALTER TABLE tbl_etranzactoutwardtransactions
+ADD COLUMN feeamount numeric NOT NULL,
+ADD COLUMN vatamount numeric NOT NULL;
+
+class Model extends Car {
+  constructor(name, mod) {
+    super(name);
+    this.model = mod;
+  }  
+  show() {
+      return this.present() + ', it is a ' + this.model
+  }
+}
+
+With an arrow function, this represents the Header object no matter who called the function:
+
+
+
+class Header {
+  constructor() {
+    this.color = "Red";
+  }
+
+//Arrow function:
+  changeColor = () => {
+    document.getElementById("demo").innerHTML += this;
+  }
+}
+
+const myheader = new Header();
+
+
+//The window object calls the function:
+window.addEventListener("load", myheader.changeColor);
+
+//A button object calls the function:
+document.getElementById("btn").addEventListener("click", myheader.changeColor);
+
+
+
+
+With a regular function, this represents the object that called the function:
+
+class Header {
+  constructor() {
+    this.color = "Red";
+  }
+
+//Regular function:
+  changeColor = function() {
+    document.getElementById("demo").innerHTML += this;
+  }
+}
+
+const myheader = new Header();
+
+//The window object calls the function:
+window.addEventListener("load", myheader.changeColor);
+
+//A button object calls the function:
+document.getElementById("btn").addEventListener("click", myheader.changeColor);
+
+
+
+
+The map() method takes three parameters:
+
+currentValue - The current element being processed
+index - The index of the current element (optional)
+array - The array that map was called upon (optional)
+
+Note: The map() method always returns a new array. It does not modify the original array.
+
+const doubled = numbers.map(x => x * 2);
+
+-- destructing
+
+const vehicles = ['mustang', 'f-150', 'expedition'];
+
+const [car, truck, suv] = vehicles;
+//
+const vehicles = ['mustang', 'f-150', 'expedition'];
+
+const [car,, suv] = vehicles;
+
+//
+const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 50
+};
+
+// Destructuring
+let {firstName, lastName, age} = person;
+
+//
+
+const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 50
+};
+
+// Destructuring
+let {firstName, lastName, age, country = "Norway"} = person;
+
+//
+
+const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 50,
+  car: {
+    brand: 'Ford',
+    model: 'Mustang',
+  }
+};
+
+// Destructuring
+let {firstName, car: { brand, model }} = person;
+
+// spread
+
+const numbersOne = [1, 2, 3];
+const numbersTwo = [4, 5, 6];
+const numbersCombined = [...numbersOne, ...numbersTwo];
+
+// modules
+
+const name = "Tobias"
+const age = 18
+
+export { name, age }
+
+export const name = "Tobias"
+export const age = 18
+
+const message = () => {
+  const name = "Tobias";
+  const age = 18;
+  return name + ' is ' + age + 'years old.';
+};
+
+export default message;
+
+import { name, age } from "./person.js";
+
+import message from "./message.js";
+
+
+
+// Tagged Templates ===>
+
+// JS createElement
+
+// JSX
+
+const myElement = <h1>React is {5 + 5} times better with JSX</h1>;
+
+Alternatively, you can use a "fragment" to wrap multiple lines. This will prevent unnecessarily adding extra nodes to the DOM.
+
+A fragment looks like an empty HTML tag: <></>.
+
+const myElement = <h1 className="myclass">Hello World</h1>;
+
+const myElement = <h1>Hello {/* Wonderful */} World </h1>;
+
+// props.children
+
+tags in between parent
+
